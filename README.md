@@ -27,5 +27,4 @@ Download this repository and open `index.html` in a browser.
 ## Author
 
 **Mohammadsadeq Garshasbi Herabad**<br>
-PhD researcher in Computer Science at Karlstad University<br>
-[Website](https://ms-garshasbi.github.io/) · [GitHub](https://github.com/ms-garshasbi) · [Contact](https://ms-garshasbi.github.io/contact.html)
+[Website](https://ms-garshasbi.github.io/) · [Contact](https://ms-garshasbi.github.io/contact.html)
