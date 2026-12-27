@@ -18,7 +18,7 @@ Slides and interactive demos for learning deep reinforcement learning, from the 
 
 ## About the demos
 
-The demos run directly in the browser, with nothing to install. The agents learn live while you watch, and you can change the settings and see the effect. Everything is written in plain JavaScript, without libraries.
+The demos run directly in the browser with nothing to install. The agents learn live. You can change the settings and see the effect. Everything is written in plain JavaScript.
 
 ## Use it offline
 
