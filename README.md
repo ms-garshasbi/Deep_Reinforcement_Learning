@@ -1,6 +1,6 @@
 # Deep Reinforcement Learning
 
-Slides and interactive demos for learning deep reinforcement learning, from the fundamentals to reinforcement learning from human feedback.
+Slides and interactive demos for the deep reinforcement learning part of the bachelor-level AI courses at Karlstad University, Sweden.
 
 **Website:** https://ms-garshasbi.github.io/Deep_Reinforcement_Learning/
 
